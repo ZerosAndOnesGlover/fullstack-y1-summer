@@ -36,7 +36,7 @@ This folder holds Week 2's answer sheets and the code for its labs and checkpoin
 | Lab 3: Build, route and store by hand | Labs (formative) | 6 | `Lab 3.md` | `lab3/` |
 | T5: The single-page app shell and router | Tickets | 100 | `T5.md` | `applied` repo |
 | T6: Views, state and persistence | Tickets | 100 | `T6.md` | `applied` repo |
-| Checkpoint: A tested cache module, 90 minutes | Checkpoint | 100 | `Checkpoint.md` | `checkpoint/` |
+| Checkpoint: A tested cache module, 90 minutes | Checkpoint | 100 | `Checkpoint.md` | `fs110-checkpoint` repo |
 | Project: Applied v0.1 live on GitHub Pages, and a demo | Module Project + Demo | 100 | `Project.md` | `applied` repo |
 | Code review: PR for T5 | Code Review | 10 | `CR T5.md` | `applied` repo |
 | Code review: PR for T6 | Code Review | 10 | `CR T6.md` | `applied` repo |
@@ -50,7 +50,7 @@ Each sheet's header names the brief it is graded against. Labs are formative: th
 
 - `practice/`: lecture try-its and experiments. Ignored by Git, never submitted.
 - `lab3/`: Lab 3's code, committed with `Lab 3.md`.
-- `checkpoint/`: the Checkpoint's code, committed with `Checkpoint.md`.
+- The Checkpoint is done in its own repo, `fs110-checkpoint`, in `4. Submissions/Repos/`, because the delivery is a pull request. `Checkpoint.md` here links to it.
 - Ticket and project code lives in its own repo, cloned in `4. Submissions/Repos/`: `applied`. The answer sheet links to its issue and pull request.
 
 To submit, follow [How each assessment is submitted](../README.md#how-each-assessment-is-submitted) in the module README.

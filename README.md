@@ -28,6 +28,11 @@ Every `weekN/` also has a `practice/` folder for lecture try-its and experiments
 | Repo | Holds |
 |---|---|
 | `applied` | FS 110: T1–T6, Project; FS 111: T1–T4, Project; FS 112: T1–T4, Project; FS 113: T1–T6, Project; FS 114: T1–T4, Project |
+| `fs110-checkpoint` | FS 110: Checkpoint (the delivery is a pull request) |
+| `fs112-checkpoint` | FS 112: Checkpoint (the delivery is a pull request) |
+| `fs113-checkpoint` | FS 113: Checkpoint (the delivery is a pull request) |
+| `fs114-lab2` | FS 114: Lab 2, kept in `lab2/` of its week folder (Part 3 runs on GitHub Actions) |
+| `fs114-checkpoint` | FS 114: Checkpoint (the delivery is a pull request) |
 | your FS 119 product's repo | FS 119: M1–M4, Final Product, Demo, Code Review, Postmortem |
 
 These are separate GitHub repos, cloned side by side in `4. Submissions/Repos/`. A repo that carries on across modules collects each module's tickets and project as further pull requests.
@@ -49,6 +54,7 @@ These are separate GitHub repos, cloned side by side in `4. Submissions/Repos/`.
 - `.gitignore` at the repo root applies to every module: dependencies (`node_modules/`), build output (`dist/`, `build/`, `out/`, `target/`, `.gradle/`, `*.class`, `*.apk`, `*.aab`), editor and OS files (`.idea/`, `local.properties`, `.DS_Store`) and secrets (`.env`, `.env.*`; a `.env.example` is still committed).
 - The rule `practice/` ignores every week's practice folder, so lecture try-its and experiments stay local. Anything meant for grading goes in `weekN/` itself.
 - A folder that is a Git repository of its own (a Git exercise, a sandbox clone) is never committed here: it lives under `practice/` or is listed in `.gitignore` by the brief that creates it.
+- Folders that are Git repos of their own, created by a lab: `4. FS 114/week11/lab1/`, `4. FS 114/week12/lab2/`.
 
 ---
 

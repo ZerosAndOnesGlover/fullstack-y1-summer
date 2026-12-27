@@ -39,6 +39,8 @@ Weights follow TRACK POLICIES §4; the gradebook is `2. Gradebook/Year1 Freshman
 | Repo | Holds |
 |---|---|
 | `applied` | T1–T4, Project |
+| `fs114-lab2` | Lab 2, kept in `lab2/` of its week folder (Part 3 runs on GitHub Actions) |
+| `fs114-checkpoint` | Checkpoint (the delivery is a pull request) |
 
 Each is its own GitHub repo, cloned in `4. Submissions/Repos/`; issues and pull requests are opened there, and the answer sheet links to them. Labs and checkpoints are committed here unless listed above.
 

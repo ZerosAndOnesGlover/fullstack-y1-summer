@@ -33,7 +33,7 @@ This folder holds Week 11's answer sheets and the code for its labs and checkpoi
 
 | Activity | Component | Points | Answer sheet | Code |
 |---|---|---|---|---|
-| Lab 1: hello-ops: a service on your own server | Labs (formative) | 6 | `Lab 1.md` | `lab1/` |
+| Lab 1: hello-ops: a service on your own server | Labs (formative) | 6 | `Lab 1.md` | `lab1/` (its own repo) |
 | T1: A server for Applied | Tickets | 100 | `T1.md` | `applied` repo |
 | T2: One origin over HTTPS, and a deploy script | Tickets | 100 | `T2.md` | `applied` repo |
 | Code review: PR for T1 | Code Review | 10 | `CR T1.md` | `applied` repo |
@@ -46,7 +46,7 @@ Each sheet's header names the brief it is graded against. Labs are formative: th
 ## Folders
 
 - `practice/`: lecture try-its and experiments. Ignored by Git, never submitted.
-- `lab1/`: Lab 1's code, committed with `Lab 1.md`.
+- `lab1/`: Lab 1's code, a Git repo of its own: it deploys with `git archive`, which packs a whole repository, and it is never pushed. The break repo's `.gitignore` leaves it out; `Lab 1.md` is committed here as usual.
 - Ticket and project code lives in its own repo, cloned in `4. Submissions/Repos/`: `applied`. The answer sheet links to its issue and pull request.
 
 To submit, follow [How each assessment is submitted](../README.md#how-each-assessment-is-submitted) in the module README.

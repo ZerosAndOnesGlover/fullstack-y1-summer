@@ -35,7 +35,7 @@ This folder holds Week 10's answer sheets and the code for its labs and checkpoi
 | Lab 3: The reading list: accounts, honest tests, and everyone | Labs (formative) | 6 | `Lab 3.md` | `lab3/` |
 | T5: Sign-in, sign-up and sessions | Tickets | 100 | `T5.md` | `applied` repo |
 | T6: Search, polish and accessibility | Tickets | 100 | `T6.md` | `applied` repo |
-| Checkpoint: A tag editor component with tests, 90 minutes | Checkpoint | 100 | `Checkpoint.md` | `checkpoint/` |
+| Checkpoint: A tag editor component with tests, 90 minutes | Checkpoint | 100 | `Checkpoint.md` | `fs113-checkpoint` repo |
 | Project: Applied v0.4: the React front end, released, and a demo | Module Project + Demo | 100 | `Project.md` | `applied` repo |
 | Code review: PR for T5 | Code Review | 10 | `CR T5.md` | `applied` repo |
 | Code review: PR for T6 | Code Review | 10 | `CR T6.md` | `applied` repo |
@@ -49,7 +49,7 @@ Each sheet's header names the brief it is graded against. Labs are formative: th
 
 - `practice/`: lecture try-its and experiments. Ignored by Git, never submitted.
 - `lab3/`: Lab 3's code, committed with `Lab 3.md`.
-- `checkpoint/`: the Checkpoint's code, committed with `Checkpoint.md`.
+- The Checkpoint is done in its own repo, `fs113-checkpoint`, in `4. Submissions/Repos/`, because the delivery is a pull request. `Checkpoint.md` here links to it.
 - Ticket and project code lives in its own repo, cloned in `4. Submissions/Repos/`: `applied`. The answer sheet links to its issue and pull request.
 
 To submit, follow [How each assessment is submitted](../README.md#how-each-assessment-is-submitted) in the module README.

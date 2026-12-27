@@ -33,10 +33,10 @@ This folder holds Week 12's answer sheets and the code for its labs and checkpoi
 
 | Activity | Component | Points | Answer sheet | Code |
 |---|---|---|---|---|
-| Lab 2: hello-ops in containers | Labs (formative) | 6 | `Lab 2.md` | `lab2/` |
+| Lab 2: hello-ops in containers | Labs (formative) | 6 | `Lab 2.md` | `lab2/` (its own repo) |
 | T3: Applied in containers | Tickets | 100 | `T3.md` | `applied` repo |
 | T4: The pipeline | Tickets | 100 | `T4.md` | `applied` repo |
-| Checkpoint: Containerise a small service, 90 minutes | Checkpoint | 100 | `Checkpoint.md` | `checkpoint/` |
+| Checkpoint: Containerise a small service, 90 minutes | Checkpoint | 100 | `Checkpoint.md` | `fs114-checkpoint` repo |
 | Project: Applied v0.5: live, released by the pipeline, and a demo | Module Project + Demo | 100 | `Project.md` | `applied` repo |
 | Code review: PR for T3 | Code Review | 10 | `CR T3.md` | `applied` repo |
 | Code review: PR for T4 | Code Review | 10 | `CR T4.md` | `applied` repo |
@@ -49,8 +49,8 @@ Each sheet's header names the brief it is graded against. Labs are formative: th
 ## Folders
 
 - `practice/`: lecture try-its and experiments. Ignored by Git, never submitted.
-- `lab2/`: Lab 2's code, committed with `Lab 2.md`.
-- `checkpoint/`: the Checkpoint's code, committed with `Checkpoint.md`.
+- `lab2/`: Lab 2's code, a Git repo of its own, pushed to GitHub as `fs114-lab2`: Part 3 runs on GitHub Actions. The break repo's `.gitignore` leaves it out; `Lab 2.md` is committed here as usual.
+- The Checkpoint is done in its own repo, `fs114-checkpoint`, in `4. Submissions/Repos/`, because the delivery is a pull request. `Checkpoint.md` here links to it.
 - Ticket and project code lives in its own repo, cloned in `4. Submissions/Repos/`: `applied`. The answer sheet links to its issue and pull request.
 
 To submit, follow [How each assessment is submitted](../README.md#how-each-assessment-is-submitted) in the module README.

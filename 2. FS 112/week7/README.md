@@ -32,7 +32,7 @@ This folder holds Week 7's answer sheets and the code for its labs and checkpoin
 |---|---|---|---|---|
 | Lab 3: Accounts for the shortener | Labs (formative) | 6 | `Lab 3.md` | `lab3/` |
 | T4: Accounts | Tickets | 100 | `T4.md` | `applied` repo |
-| Checkpoint: A small Express API, 90 minutes | Checkpoint | 100 | `Checkpoint.md` | `checkpoint/` |
+| Checkpoint: A small Express API, 90 minutes | Checkpoint | 100 | `Checkpoint.md` | `fs112-checkpoint` repo |
 | Project: Applied v0.3: the API with accounts, released, and a demo | Module Project + Demo | 100 | `Project.md` | `applied` repo |
 | Code review: PR for T4 | Code Review | 10 | `CR T4.md` | `applied` repo |
 | Code review: PR for the v0.3 release | Code Review | 10 | `CR Project.md` | `applied` repo |
@@ -45,7 +45,7 @@ Each sheet's header names the brief it is graded against. Labs are formative: th
 
 - `practice/`: lecture try-its and experiments. Ignored by Git, never submitted.
 - `lab3/`: Lab 3's code, committed with `Lab 3.md`.
-- `checkpoint/`: the Checkpoint's code, committed with `Checkpoint.md`.
+- The Checkpoint is done in its own repo, `fs112-checkpoint`, in `4. Submissions/Repos/`, because the delivery is a pull request. `Checkpoint.md` here links to it.
 - Ticket and project code lives in its own repo, cloned in `4. Submissions/Repos/`: `applied`. The answer sheet links to its issue and pull request.
 
 To submit, follow [How each assessment is submitted](../README.md#how-each-assessment-is-submitted) in the module README.

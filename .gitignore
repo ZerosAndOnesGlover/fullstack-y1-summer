@@ -23,3 +23,8 @@ local.properties
 .env
 .env.*
 !.env.example
+
+# FS 114 Labs 1-2: Git repos of their own (Lab 1 deploys with git archive;
+# Lab 2 is pushed as fs114-lab2 so GitHub Actions can run on it)
+4. FS 114/week11/lab1/
+4. FS 114/week12/lab2/
